@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Test_UI</string>
+    <string name="t_p_tin">Tập tin</string>
+    <string name="hd_cong_ty_abc_dox">HD cong ty ABC.dox</string>
+</resources>
